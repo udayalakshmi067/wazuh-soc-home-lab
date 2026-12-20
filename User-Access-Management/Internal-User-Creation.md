@@ -144,36 +144,7 @@ During this activity, I explored:
 | Access Management | Understood role-based permissions |
 
 ---
-
-## 8. Evidence and Screenshots
-
-### Screenshot 1 – Internal User Management
-
-Add your actual screenshot of the Wazuh internal user management interface.
-
-![Internal User Management](Screenshots/Internal-User-Management.png)
-
-**Observation:** Explored the internal user administration interface.
-
-### Screenshot 2 – Internal User Creation
-
-Add your actual screenshot showing the user creation process or created user entry.
-
-![Internal User Creation](Screenshots/Internal-User-Creation.png)
-
-**Observation:** Created an internal user and reviewed the user management interface.
-
-### Screenshot 3 – User Role Mapping
-
-Add your actual screenshot showing the user-role mapping configuration.
-
-![User Role Mapping](Screenshots/User-Role-Mapping.png)
-
-**Observation:** Explored role mapping and understood how users are associated with roles.
-
----
-
-## 9. SOC Analyst L1 Relevance
+## 10. SOC Analyst L1 Relevance
 
 This activity provided foundational exposure to security platform administration.
 
@@ -187,7 +158,7 @@ The knowledge gained is relevant to SOC operations because analysts should under
 
 ---
 
-## 10. Key Learning Outcomes
+## 11. Key Learning Outcomes
 
 Through this activity, I gained an understanding of:
 
@@ -200,7 +171,7 @@ Through this activity, I gained an understanding of:
 
 ---
 
-## 11. Conclusion
+## 12. Conclusion
 
 This activity provided practical exposure to internal user creation and role mapping in the Wazuh SIEM platform.
 
