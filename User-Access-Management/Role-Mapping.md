@@ -90,20 +90,7 @@ Key observations:
 - Roles help control access to security management features.
 - Proper permission management is important for SIEM administration.
 
-## 8. Screenshots and Evidence
-
-Add your actual lab screenshots below:
-
-### Internal User Management
-![Internal User Management](Screenshots/Internal-User-Management.png)
-
-### Role Mapping Interface
-![Role Mapping](Screenshots/User-Role-Mapping.png)
-
-### User and Role Details
-![User Role Details](Screenshots/User-Role-Details.png)
-
-## 9. SOC Analyst L1 Relevance
+## 8. SOC Analyst L1 Relevance
 
 Understanding user access management is useful for SOC operations because analysts work with security monitoring platforms that contain sensitive logs, alerts and investigation data.
 
@@ -115,14 +102,14 @@ This activity helped me understand:
 - Permission management in a SIEM environment.
 - The importance of least-privilege access.
 
-## 10. Learning Outcomes
+## 9. Learning Outcomes
 
 - Understood the purpose of RBAC.
 - Explored internal user role mapping in Wazuh.
 - Learned the relationship between users, roles and permissions.
 - Understood how access control supports SIEM security.
 
-## 11. Conclusion
+## 10. Conclusion
 
 Exploring role mapping in Wazuh provided practical exposure to user access management and Role-Based Access Control. This activity improved my understanding of how SIEM platforms manage user permissions and protect access to security monitoring resources.
 
