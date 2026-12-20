@@ -116,23 +116,8 @@ Repeated SSH authentication failures may indicate:
 
 However, repeated failures alone do not prove a successful attack. Analysts should review event frequency, source information, usernames, related activity and system context before drawing conclusions.
 
-## 10. Screenshots and Evidence
 
-Add your actual lab screenshots:
-
-### Wazuh Security Dashboard
-![Wazuh Dashboard](Screenshots/Wazuh-Dashboard.png)
-
-### SSH Authentication Failure Alert
-![SSH Authentication Alert](Screenshots/SSH-Authentication-Alert.png)
-
-### Brute-Force Related Alert Details
-![SSH Alert Details](Screenshots/SSH-Brute-Force-Alert-Details.png)
-
-### Event Timestamp and Log Details
-![SSH Event Details](Screenshots/SSH-Event-Details.png)
-
-## 11. SOC Analyst L1 Skills Demonstrated
+## 10 SOC Analyst L1 Skills Demonstrated
 
 - SSH authentication monitoring.
 - Security event analysis.
@@ -142,7 +127,7 @@ Add your actual lab screenshots:
 - Linux security log understanding.
 - Basic incident investigation and documentation.
 
-## 12. Learning Outcomes
+## 11. Learning Outcomes
 
 - Understood SSH brute-force attack concepts.
 - Explored authentication failure events.
@@ -151,7 +136,7 @@ Add your actual lab screenshots:
 - Understood the importance of timestamps, rule information and event details.
 - Gained practical exposure to a basic SOC detection workflow.
 
-## 13. Conclusion
+## 12. Conclusion
 
 This controlled SSH brute-force detection exercise provided practical exposure to authentication monitoring and security alert investigation using Wazuh SIEM.
 
