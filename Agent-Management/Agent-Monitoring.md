@@ -102,23 +102,7 @@ Key observations:
 - Agent communication is important for receiving endpoint security events.
 - Disconnected agents may create monitoring gaps.
 
-## 9. Screenshots and Evidence
-
-Add your actual screenshots:
-
-### Agent Dashboard Overview
-![Agent Dashboard](Screenshots/Agent-Dashboard-Overview.png)
-
-### Agent Connection Status
-![Agent Connection Status](Screenshots/Agent-Connection-Status.png)
-
-### Agent Details and Information
-![Agent Details](Screenshots/Agent-Details.png)
-
-### Agent Monitoring View
-![Agent Monitoring](Screenshots/Agent-Monitoring.png)
-
-## 10. SOC Analyst L1 Relevance
+## 9. SOC Analyst L1 Relevance
 
 This activity provided practical exposure to:
 
@@ -129,7 +113,7 @@ This activity provided practical exposure to:
 - Security monitoring infrastructure.
 - Identifying possible monitoring gaps.
 
-## 11. Learning Outcomes
+## 10. Learning Outcomes
 
 - Understood Wazuh agent monitoring.
 - Explored agent connection status.
@@ -137,7 +121,7 @@ This activity provided practical exposure to:
 - Learned the importance of agent availability.
 - Understood how endpoint connectivity supports security event collection.
 
-## 12. Conclusion
+## 11. Conclusion
 
 Exploring Wazuh Agent monitoring improved my understanding of endpoint visibility and centralized security monitoring. Reviewing agent status and connection information helped me understand how SOC teams monitor the health of their security monitoring infrastructure.
 
