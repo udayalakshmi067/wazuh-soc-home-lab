@@ -108,27 +108,7 @@ Key findings:
 
 **Investigation note:** Record whether Wazuh generated a corresponding brute-force alert, or whether only authentication failure logs were observed. These are different outcomes.
 
-## 8. Evidence and Screenshots
-
-Add actual screenshots from your lab.
-
-### Evidence 1: Wazuh Dashboard
-
-![Wazuh Dashboard](Screenshots/Wazuh-Dashboard.png)
-
-### Evidence 2: SSH Authentication Failure Event
-
-![SSH Authentication Failure](Screenshots/SSH-Authentication-Failure.png)
-
-### Evidence 3: Wazuh Alert Details
-
-![Wazuh Alert Details](Screenshots/SSH-Brute-Force-Alert.png)
-
-### Evidence 4: Event Timestamp and Log Information
-
-![Event Details](Screenshots/SSH-Event-Details.png)
-
-## 9. SOC Analyst Investigation Workflow
+## 8. SOC Analyst Investigation Workflow
 
 The following workflow summarizes the investigation approach:
 
@@ -140,7 +120,7 @@ The following workflow summarizes the investigation approach:
 6. Assess whether the activity requires escalation.
 7. Document findings and supporting evidence.
 
-## 10. Recommended Security Measures
+## 9. Recommended Security Measures
 
 - Disable password-based SSH authentication where appropriate.
 - Use SSH key-based authentication.
@@ -150,7 +130,7 @@ The following workflow summarizes the investigation approach:
 - Use appropriate account lockout or rate-limiting controls.
 - Review Wazuh alerts regularly.
 
-## 11. SOC Analyst L1 Skills Demonstrated
+## 10. SOC Analyst L1 Skills Demonstrated
 
 - SSH authentication monitoring.
 - Linux security log analysis.
@@ -160,7 +140,7 @@ The following workflow summarizes the investigation approach:
 - Security event documentation.
 - Basic incident investigation workflow.
 
-## 12. Investigation Conclusion
+## 11. Investigation Conclusion
 
 This lab exercise provided practical experience in examining SSH authentication failures and exploring Wazuh SIEM for security monitoring.
 
