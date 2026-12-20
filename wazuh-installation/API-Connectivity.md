@@ -81,33 +81,8 @@ Understanding API connectivity is useful for SOC analysts because:
 - It supports understanding of centralized security monitoring.
 - It provides foundational knowledge of SIEM administration.
 
-## 7. Evidence and Screenshots
 
-### Screenshot 1 – Wazuh Dashboard
-
-Add a screenshot showing the successfully opened Wazuh dashboard.
-
-![Wazuh Dashboard](Screenshots/Wazuh-Dashboard.png)
-
-**Observation:** Successfully accessed the Wazuh dashboard and explored its monitoring interface.
-
-### Screenshot 2 – API Connection
-
-Add your actual screenshot showing the Wazuh API connection status.
-
-![Wazuh API Connectivity](Screenshots/API-Connection-Status.png)
-
-**Observation:** Observed the API connection information within the Wazuh environment.
-
-### Screenshot 3 – Dashboard Overview
-
-Add a screenshot showing the main dashboard overview.
-
-![Dashboard Overview](Screenshots/Dashboard-Overview.png)
-
-**Observation:** Explored the dashboard components and available security monitoring information.
-
-## 8. Key Learning Outcomes
+## 7. Key Learning Outcomes
 
 Through this activity, I gained an understanding of:
 
@@ -118,6 +93,6 @@ Through this activity, I gained an understanding of:
 5. Basic Wazuh dashboard navigation.
 6. The role of centralized monitoring interfaces in SOC operations.
 
-## 10. Conclusion
+## 8. Conclusion
 
 Explored the Wazuh dashboard and observed its API connectivity and security monitoring interface.
