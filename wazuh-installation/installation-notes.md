@@ -47,7 +47,7 @@ After setting up Wazuh, I accessed the Wazuh Dashboard through a web browser.
 - Reviewed the overall dashboard layout.
 
 ### Dashboard Screenshot
-![Wazuh Dashboard](wazuh-dashboard.png)
+![Wazuh Dashboard](wazuh-dashboard pic.png)
 
 ---
 
