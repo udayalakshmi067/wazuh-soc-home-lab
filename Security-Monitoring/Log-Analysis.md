@@ -114,20 +114,8 @@ Key observations:
 - Log information helps analysts understand the activity behind security alerts.
 - Reviewing related events can support further investigation.
 
-## 10. Screenshots and Evidence
 
-Add your actual screenshots:
-
-### Log Overview
-![Log Overview](Screenshots/Log-Overview.png)
-
-### Log Entries with Timestamps
-![Log Timestamps](Screenshots/Log-Timestamps.png)
-
-### Detailed Log Information
-![Log Details](Screenshots/Log-Details.png)
-
-## 11. SOC Analyst L1 Relevance
+## 10. SOC Analyst L1 Relevance
 
 This activity provided practical exposure to:
 
@@ -138,7 +126,7 @@ This activity provided practical exposure to:
 - Basic event correlation.
 - Security investigation documentation.
 
-## 12. Learning Outcomes
+## 11. Learning Outcomes
 
 - Understood the role of logs in security operations.
 - Explored log records in Wazuh.
@@ -146,7 +134,7 @@ This activity provided practical exposure to:
 - Learned how logs support alert investigation.
 - Developed a basic understanding of SIEM log analysis.
 
-## 13. Conclusion
+## 12. Conclusion
 
 Exploring log analysis in Wazuh improved my understanding of how security events are recorded and examined in a SIEM platform. Reviewing timestamps, event descriptions and available log details provided a foundation for performing initial SOC investigations.
 
