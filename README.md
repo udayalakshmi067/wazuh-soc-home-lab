@@ -10,10 +10,6 @@ I configured the Wazuh dashboard, connected an endpoint agent, monitored securit
 
 ---
 
-## Wazuh Dashboard
-The following screenshot shows my Wazuh SIEM dashboard, which I used to explore security monitoring, endpoint visibility, agent management, and security alert investigation.
-
-![Wazuh Dashboard](Screenshots/Wazuh-Dashboard pic.png)
 ## Lab Environment
 
 | Component | Description |
