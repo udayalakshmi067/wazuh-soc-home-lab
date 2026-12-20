@@ -118,6 +118,10 @@ Through this activity, I gained an understanding of:
 5. Basic Wazuh dashboard navigation.
 6. The role of centralized monitoring interfaces in SOC operations.
 
-## 9. Conclusion
+10. Conclusion
 
-This
+This exercise improved my understanding of authentication monitoring, SSH brute-force detection concepts and security alert investigation using Wazuh SIEM.
+
+Environment: Controlled Wazuh Home Lab
+
+Activity: SSH Brute-Force Detection Exercise
