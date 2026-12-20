@@ -6,7 +6,7 @@ I built this home lab to understand how a SIEM platform is used for security mon
 
 I used Wazuh to explore endpoint monitoring, agent connectivity, security alerts, log analysis and detection rules. I also performed a controlled SSH brute-force detection exercise to observe how authentication-related events appear in the dashboard.
 
-This repository contains screenshots, configurations and notes from the activities I completed during the lab.
+This repository contains screenshots, configurations and notes from the activities I completed during the lab
 
 Environment
 Component	Details
