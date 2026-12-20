@@ -97,20 +97,7 @@ Key observations:
 - Agent connectivity is important for security event collection.
 - The manager provides centralized visibility into monitored endpoints.
 
-## 9. Screenshots and Evidence
-
-Add your actual screenshots:
-
-### Wazuh Agent Registration
-![Agent Registration](Screenshots/Agent-Registration.png)
-
-### Agent Details
-![Agent Details](Screenshots/Agent-Details.png)
-
-### Agent Appearing in Dashboard
-![Agent Dashboard](Screenshots/Agent-Dashboard.png)
-
-## 10. SOC Analyst L1 Relevance
+## 9. SOC Analyst L1 Relevance
 
 This activity provided practical exposure to:
 
@@ -121,7 +108,7 @@ This activity provided practical exposure to:
 - Centralized security monitoring.
 - Endpoint visibility.
 
-## 11. Learning Outcomes
+## 10. Learning Outcomes
 
 - Understood the purpose of Wazuh Agents.
 - Explored agent registration.
@@ -129,7 +116,7 @@ This activity provided practical exposure to:
 - Verified agent visibility in the dashboard.
 - Understood the importance of endpoint monitoring in SOC operations.
 
-## 12. Conclusion
+## 11. Conclusion
 
 Exploring Wazuh Agent registration provided practical knowledge of endpoint integration with a centralized SIEM platform. This activity helped me understand how monitored endpoints contribute security information to the Wazuh Manager for further analysis.
 
