@@ -95,20 +95,7 @@ Key observations:
 - Timestamps provide information about when events occurred.
 - Individual alerts can be opened for more detailed investigation.
 
-## 9. Screenshots and Evidence
-
-Add your actual lab screenshots:
-
-### Wazuh Security Monitoring Dashboard
-![Security Monitoring Dashboard](Screenshots/Security-Monitoring-Dashboard.png)
-
-### Last 24 Hours Alert Overview
-![Last 24 Hours Alerts](Screenshots/Last-24-Hours-Alerts.png)
-
-### Alert Monitoring Overview
-![Alert Overview](Screenshots/Alert-Overview.png)
-
-## 10. SOC Analyst L1 Relevance
+## 9. SOC Analyst L1 Relevance
 
 This activity helped me understand basic SOC monitoring responsibilities, including:
 
@@ -118,7 +105,7 @@ This activity helped me understand basic SOC monitoring responsibilities, includ
 - Observing security events over time.
 - Identifying alerts for further investigation.
 
-## 11. Learning Outcomes
+## 10. Learning Outcomes
 
 - Explored the Wazuh security monitoring dashboard.
 - Reviewed the alert overview.
@@ -126,7 +113,7 @@ This activity helped me understand basic SOC monitoring responsibilities, includ
 - Understood timestamps and alert severity.
 - Learned how dashboard monitoring supports security operations.
 
-## 12. Conclusion
+## 11. Conclusion
 
 Exploring the Wazuh security monitoring dashboard provided practical exposure to SIEM-based alert monitoring. Reviewing the last 24 hours of alerts helped me understand how security analysts observe recent security activity and identify events that may require investigation.
 
