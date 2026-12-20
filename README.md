@@ -117,7 +117,7 @@ Further Practice
 
 I plan to extend this lab with:
 
-Windows authentication event investigation
+Windows authentication event investigation.
 File Integrity Monitoring
 False-positive analysis
 Additional detection rule testing
