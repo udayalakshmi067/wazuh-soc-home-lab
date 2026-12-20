@@ -46,8 +46,6 @@ After setting up Wazuh, I accessed the Wazuh Dashboard through a web browser.
 - Explored the navigation and management features.
 - Reviewed the overall dashboard layout.
 
-### Dashboard Screenshot
-![Wazuh Dashboard](wazuh-dashboard pic.png)
 
 ---
 
@@ -59,10 +57,7 @@ I explored the Wazuh API connection and observed its connectivity status through
 - Explored the API configuration within the dashboard.
 - Understood the role of the API in communication between dashboard components and Wazuh services.
 
-### API Connection Screenshot
-![Wazuh API Connection](wazuh-api-connection.png)
 
----
 
 ## 6. Initial Platform Exploration
 After accessing the dashboard, I explored the following areas:
